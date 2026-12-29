@@ -1,6 +1,4 @@
 import React from "react";
-import { CgWorkAlt } from "react-icons/cg";
-import { FaReact } from "react-icons/fa";
 import { LuGraduationCap } from "react-icons/lu";
 import BhumioSyncImg from "@/public/bhumios-sync.png";
 import AkashEStoreImg from "@/public/e-commerce.png";
@@ -38,8 +36,8 @@ export const projectsData = [
   {
     title: "NxtCl",
     description:
-      "Developed frontend npm package with Babel + Webpack to explore library design, Storybook documentation, and modular components. Configured CI/CD using GitHub Actions with Semantic Release, automating builds, versioning, publishing, reducing manual release effort by 90%",
-    tags: ["HTML", "CSS", "Storybook", "Babel", "Npm"],
+      "Engineered and published a zero-dependency React component library on npm with TypeScript support. Built 22 accessible modular components with flexible variants, documented them in Storybook, and automated builds, versioning, and publishing with GitHub Actions and Semantic Release.",
+    tags: ["React", "TypeScript", "Storybook", "npm", "GitHub Actions"],
     githubLink: "https://github.com/Akash007670/nxt-cl",
     liveLink: "https://akash007670.github.io/nxt-cl/?path=/docs/nxt-cl-button--docs",
     imageUrl: NxtClImg,
@@ -76,48 +74,124 @@ export const projectsData = [
 export const experiencesData = [
   {
     title: "B.Tech CSE",
-    location: "LPU, Jalandhar",
+    location: "Lovely Professional University, Phagwara",
     description:
-      " I pursued my Bachelor's degree in Computer Science and Engineering from Lovely Professional University. Throughout my time at university, I was deeply engaged in coursework that ranged from fundamental concepts to advanced topics in the field. This comprehensive education has equipped me with the knowledge and expertise necessary to excel as a Frontend developer",
+      "Bachelor of Technology in Computer Science. Graduated with a CGPA of 7.62 / 10.",
     icon: React.createElement(LuGraduationCap),
-    date: "2019 - 2023",
+    date: "Jul 2019 – Jul 2023",
+  },
+] as const;
+
+export const companyExperiencesData = [
+  {
+    companyName: "Disecto Technologies",
+    companyImage:
+      "https://www.google.com/s2/favicons?domain=disecto.com&sz=128",
+    websiteScreenshot:
+      "https://image.thum.io/get/fullpage/https://disecto.com/",
+    websiteUrl: "https://disecto.com/",
+    role: "Frontend Engineer Intern",
+    date: "Jun 2021 – Jun 2022",
+    achievements: [
+      "Developed and maintained complex client UI features for an enterprise data anonymization platform.",
+      "Turned privacy classification datasets into intuitive React interfaces.",
+      "Built pixel-perfect responsive modules with modern CSS across diverse viewports and devices.",
+      "Worked in Agile ceremonies with engineering peers and product stakeholders to troubleshoot bugs and improve delivery.",
+    ],
+    skills: ["React", "Redux", "Chakra UI", "Modern CSS", "Agile"],
   },
   {
-    title: "Front-End Developer Intern",
-    location: "Disecto Technologies",
-    description:
-      "I worked as a front-end developer for 1 year at Disecto Technologies where I was responsible for the development of data anonymization application/classification from the scratch and creating good user experience and scaling up the development rate.",
-    icon: React.createElement(CgWorkAlt),
-    date: "2021 - 2022",
-  },
-  {
-    title: "Front-End Developer",
-    location: "GoGroup",
-    description:
-      "Currently at GoGroup, I was part of the founding engineering effort on Wandel. I've owned the frontend end-to-end — architecting the website, admin panel, and employer-facing platforms with a focus on performance, maintainability, and clean UX. My core stack includes React.js, Next.js, TypeScript, Tailwind CSS, Redux, and Sass — and I'm equally comfortable reaching for tools like Framer Motion for polished interactions, Zod for robust validation, or Storybook for building reliable component libraries. I also work across the stack with Node.js, Express.js, MongoDB, and PostgreSQL when needed ",
-    icon: React.createElement(FaReact),
-    date: "2022 - present",
+    companyName: "GoGroup",
+    companyImage:
+      "https://www.google.com/s2/favicons?domain=gogroup.co&sz=128",
+    websiteScreenshot:
+      "https://image.thum.io/get/fullpage/https://www.gogroup.co/",
+    websiteUrl: "https://www.gogroup.co/",
+    role: "Frontend Engineer · Trustspace & Supernova Teams",
+    date: "Jun 2022 – May 2026",
+    achievements: [
+      "Built an intelligent autosave system for Trustspace with conditional save logic based on field hierarchy and business rules.",
+      "Developed a KPI management module with 40+ configurable inputs, dynamic validation, and real-time chart updates.",
+      "Implemented training and assessment workflows with questionnaire testing, pass/fail handling, and retry scenarios.",
+      "Created reusable React components and API integrations across customer, employer, and website portals.",
+      "Independently built Supernova's Next.js tenant management frontend with admin/user workflows, visualizations, and form-driven interfaces.",
+      "Implemented structured Zod validation and reusable UI components with modern React patterns.",
+    ],
+    skills: [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Shadcn UI",
+      "Zod",
+      "React Query",
+      "Redux Toolkit",
+      "Tailwind CSS",
+      "Data Visualization",
+    ],
   },
 ] as const;
 
 export const skillsData = [
-  "HTML",
-  "CSS",
-  "JavaScript",
-  "React.js",
-  "Next.js",
-  "Node.js",
-  "Redux",
-  "Git",
-  "Chakra-UI",
-  "Styled-Components",
-  "Figma",
-  "Tailwind",
-  "MongoDB",
-  "Express.js",
-  "Chart.js",
-  "Sass",
-  "Framer Motion",
-  "TypeScript",
-  "GraphQL",
+  {
+    category: "Languages",
+    skills: ["JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3"],
+  },
+  {
+    category: "Frontend",
+    skills: [
+      "React.js",
+      "Next.js",
+      "Redux Toolkit",
+      "React Query",
+      "React Hook Form",
+      "Zod",
+      "Framer Motion",
+    ],
+  },
+  {
+    category: "Styling & UI",
+    skills: [
+      "Tailwind CSS",
+      "Sass/SCSS",
+      "Styled Components",
+      "Shadcn UI",
+      "Chakra UI",
+      "Storybook",
+    ],
+  },
+  {
+    category: "Architecture & Performance",
+    skills: [
+      "Design Systems",
+      "Custom Hooks",
+      "Memoization",
+      "Performance Optimization",
+      "Virtualization",
+      "SSR/SSG",
+      "Core Web Vitals",
+      "Code Splitting",
+    ],
+  },
+  {
+    category: "Testing & Tooling",
+    skills: [
+      "Jest",
+      "Git",
+      "GitHub Actions",
+      "Docker",
+      "Postman",
+      "CI/CD Pipelines",
+      "Semantic Release",
+    ],
+  },
+  {
+    category: "AI Tools & Backend (Familiar)",
+    skills: [
+      "Prompt Engineering",
+      "Semantic Search",
+      "Node.js",
+      "Express.js",
+      "NestJS",
+    ],
+  },
 ] as const;
